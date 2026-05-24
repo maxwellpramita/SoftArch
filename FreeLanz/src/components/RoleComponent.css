@@ -1,0 +1,170 @@
+.role-container {
+  padding: 2rem 1rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 550px;
+}
+
+@media (min-width: 768px) {
+  .role-container {
+    padding: 4rem;
+  }
+}
+
+.role-greeting {
+  color: #64748b;
+  font-weight: 500;
+  font-style: italic;
+  font-size: 1.125rem;
+}
+
+.role-welcome {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.025em;
+  text-align: center;
+  margin-top: 0.25rem;
+}
+
+@media (min-width: 768px) {
+  .role-welcome {
+    font-size: 3.75rem;
+  }
+}
+
+.role-brand {
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: #2b66ff;
+  letter-spacing: -0.025em;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+@media (min-width: 768px) {
+  .role-brand {
+    font-size: 3.75rem;
+  }
+}
+
+.role-desc {
+  color: #94a3b8;
+  font-weight: 500;
+  font-style: italic;
+  margin-bottom: 2.5rem;
+  text-align: center;
+}
+
+/* Grid Dua Kolom Pilihan Peran */
+.role-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.5rem;
+  width: 100%;
+  max-width: 42rem;
+  margin-bottom: 3rem;
+}
+
+@media (min-width: 768px) {
+  .role-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Tombol Peran */
+.btn-role-freelancer, .btn-role-client {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2rem;
+  border-radius: 1rem;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  height: 16rem;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-role-freelancer {
+  background-color: #2fe3e1;
+}
+
+.btn-role-freelancer:hover {
+  background-color: #25cfcd;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(47, 227, 225, 0.3);
+}
+
+.btn-role-client {
+  background-color: #44a5ff;
+}
+
+.btn-role-client:hover {
+  background-color: #2f96f5;
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(68, 165, 255, 0.3);
+}
+
+/* Ilustrasi SVG */
+.icon-svg-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  flex-grow: 1;
+}
+
+.role-svg {
+  position: relative;
+  width: 6rem;
+  height: 4rem;
+  transition: transform 0.3s ease;
+}
+
+.btn-role-freelancer:hover .role-svg, 
+.btn-role-client:hover .role-svg {
+  transform: scale(1.1);
+}
+
+.btn-role-freelancer .role-svg {
+  color: #093eff;
+}
+
+.btn-role-client .role-svg {
+  color: #ccff00;
+}
+
+/* Badge di bagian bawah tombol */
+.role-badge {
+  background-color: #ffffff;
+  color: #0f172a;
+  font-weight: 700;
+  padding: 0.625rem 1.5rem;
+  border-radius: 9999px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  font-size: 0.875rem;
+  letter-spacing: 0.025em;
+}
+
+/* Footer Login */
+.role-footer {
+  color: #64748b;
+  font-weight: 500;
+}
+
+.role-login-link {
+  color: #2b66ff;
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 2px solid #2b66ff;
+  padding-bottom: 2px;
+}
+
+.role-login-link:hover {
+  color: #1d4ed8;
+  border-color: #1d4ed8;
+}

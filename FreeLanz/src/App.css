@@ -1,0 +1,125 @@
+.app-container {
+  min-height: 100vh;
+  background-color: #071375;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Pola Garis Kisi Biru (Blueprint Grid) */
+.blueprint-grid {
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.1) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.1) 1px, transparent 1px);
+  background-size: 40px 40px;
+}
+
+/* Segitiga Latar Belakang */
+.bg-triangle-1 {
+  position: absolute;
+  top: 10%;
+  left: 5%;
+  width: 12rem;
+  height: 12rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  transform: rotate(-12deg);
+  border-radius: 0.5rem;
+  pointer-events: none;
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+.bg-triangle-2 {
+  position: absolute;
+  bottom: 10%;
+  right: 5%;
+  width: 18rem;
+  height: 18rem;
+  background-color: rgba(255, 255, 255, 0.03);
+  transform: rotate(45deg);
+  border-radius: 0.5rem;
+  pointer-events: none;
+  clip-path: polygon(50% 0%, 0% 100%, 100% 100%);
+}
+
+/* Wrapper Utama Kartu Pendaftaran */
+.card-wrapper {
+  width: 100%;
+  max-width: 1024px;
+  background-color: #ffffff;
+  border-radius: 1.5rem;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+  position: relative;
+  z-index: 10;
+  transition: all 0.3s ease;
+}
+
+/* Screen 5: Halaman Sukses */
+.success-container {
+  padding: 3rem 1.5rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+@media (min-width: 768px) {
+  .success-container {
+    padding: 6rem 3rem;
+  }
+}
+
+.success-icon-box {
+  width: 5rem;
+  height: 5rem;
+  background-color: #ecfdf5;
+  color: #059669;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.success-title {
+  font-size: 1.875rem;
+  font-weight: 900;
+  color: #0f172a;
+  margin-bottom: 1rem;
+  letter-spacing: -0.025em;
+}
+
+@media (min-width: 768px) {
+  .success-title {
+    font-size: 3rem;
+  }
+}
+
+.success-desc {
+  color: #64748b;
+  max-width: 28rem;
+  font-size: 1rem;
+  line-height: 1.625;
+  margin-bottom: 2rem;
+}
+
+.btn-home {
+  background-color: #071375;
+  color: #ffffff;
+  font-weight: 700;
+  padding: 0.875rem 2rem;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  transition: background-color 0.2s ease;
+}
+
+.btn-home:hover {
+  background-color: #050e55;
+}

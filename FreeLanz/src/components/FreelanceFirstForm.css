@@ -1,0 +1,466 @@
+.split-layout {
+  display: flex;
+  flex-direction: row;
+  min-height: 600px;
+  width: 100%;
+}
+
+/* Sisi Kiri - Branding Sidebar (Lebar 38% tetap) */
+.brand-sidebar {
+  width: 38%;
+  background-color: #071375;
+  padding: 2.5rem 1.5rem;
+  color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  position: relative;
+  overflow: hidden;
+  border-right: 1px solid rgba(255, 255, 255, 0.1);
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .brand-sidebar {
+    padding: 3rem;
+  }
+}
+
+.brand-text-container {
+  z-index: 10;
+}
+
+.brand-title-small {
+  font-size: 1rem;
+  font-weight: 700;
+  display: block;
+}
+
+@media (min-width: 768px) {
+  .brand-title-small {
+    font-size: 1.125rem;
+  }
+}
+
+.brand-heading {
+  font-size: 1.25rem;
+  font-weight: 900;
+  letter-spacing: -0.025em;
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  .brand-heading {
+    font-size: 3rem;
+  }
+}
+
+.brand-subheading {
+  color: #bfdbfe;
+  font-size: 0.75rem;
+  font-weight: 300;
+  line-height: 1.625;
+  max-width: 20rem;
+}
+
+@media (min-width: 768px) {
+  .brand-subheading {
+    font-size: 1.125rem;
+  }
+}
+
+.brand-illustration-wrapper {
+  margin: 1rem 0;
+  display: flex;
+  justify-content: flex-start;
+  z-index: 10;
+}
+
+.brand-illustration {
+  width: 6rem;
+  height: 4rem;
+  color: #ffffff;
+  opacity: 0.9;
+}
+
+@media (min-width: 640px) {
+  .brand-illustration {
+    width: 9rem;
+    height: 6rem;
+  }
+}
+
+@media (min-width: 768px) {
+  .brand-illustration {
+    width: 12rem;
+    height: 8rem;
+  }
+}
+
+.brand-footer {
+  font-size: 0.625rem;
+  color: rgba(191, 219, 254, 0.6);
+  z-index: 10;
+}
+
+@media (min-width: 768px) {
+  .brand-footer {
+    font-size: 0.875rem;
+  }
+}
+
+/* Sisi Kanan - Area Pengisian Formulir (Lebar 62% tetap) */
+.form-content-area {
+  width: 62%;
+  padding: 1.25rem;
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .form-content-area {
+    padding: 3rem;
+  }
+}
+
+/* Navigasi Header Atas */
+.header-navigation {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.5rem;
+}
+
+.btn-nav-back {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  color: #94a3b8;
+  font-weight: 500;
+  font-size: 0.75rem;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+@media (min-width: 768px) {
+  .btn-nav-back {
+    font-size: 0.875rem;
+  }
+}
+
+.btn-nav-back:hover {
+  color: #475569;
+}
+
+.btn-nav-back svg {
+  margin-right: 0.25rem;
+}
+
+/* Indikator Langkah */
+.step-indicator-wrapper {
+  display: flex;
+  align-items: center;
+}
+
+.step-indicator-active, .step-indicator-completed, .step-indicator-inactive {
+  width: 1.25rem;
+  height: 1.25rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 0.625rem;
+}
+
+@media (min-width: 768px) {
+  .step-indicator-active, .step-indicator-completed, .step-indicator-inactive {
+    width: 1.5rem;
+    height: 1.5rem;
+    font-size: 0.75rem;
+  }
+}
+
+.step-indicator-active {
+  background-color: #ccff00;
+  color: #0f172a;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.step-indicator-completed {
+  background-color: #071375;
+  color: #ffffff;
+}
+
+.step-indicator-inactive {
+  background-color: #f1f5f9;
+  color: #94a3b8;
+}
+
+.step-divider {
+  width: 1rem;
+  height: 2px;
+  background-color: #e2e8f0;
+  margin: 0 0.375rem;
+}
+
+@media (min-width: 768px) {
+  .step-divider {
+    width: 1.5rem;
+    margin: 0 0.5rem;
+  }
+}
+
+/* Judul & Keterangan Form */
+.form-heading-title {
+  font-size: 1.125rem;
+  font-weight: 900;
+  color: #0f172a;
+  letter-spacing: -0.025em;
+  text-transform: uppercase;
+}
+
+@media (min-width: 768px) {
+  .form-heading-title {
+    font-size: 1.875rem;
+  }
+}
+
+.form-heading-subtitle {
+  font-size: 0.56rem;
+  color: #94a3b8;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-top: 0.125rem;
+}
+
+@media (min-width: 768px) {
+  .form-heading-subtitle {
+    font-size: 0.75rem;
+  }
+}
+
+/* Grup Form & Input Field */
+.form-field-group {
+  margin-top: 1.5rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.625rem;
+  font-weight: 900;
+  color: #0f172a;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  margin-bottom: 0.375rem;
+}
+
+@media (min-width: 768px) {
+  .form-label {
+    font-size: 0.75rem;
+  }
+}
+
+.form-input {
+  width: 100%;
+  background-color: #f8fafc;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  color: #1e293b;
+  font-size: 0.75rem;
+  font-weight: 500;
+  outline: none;
+  transition: border-color 0.2s ease;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .form-input {
+    padding: 0.625rem 1rem;
+    font-size: 0.875rem;
+  }
+}
+
+.form-input:focus {
+  border-color: #2b66ff;
+}
+
+.form-input-disabled {
+  width: 100%;
+  background-color: #f1f5f9;
+  border: 2px solid #e2e8f0;
+  border-radius: 0.75rem;
+  padding: 0.5rem 0.75rem;
+  color: #64748b;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: not-allowed;
+  box-sizing: border-box;
+}
+
+@media (min-width: 768px) {
+  .form-input-disabled {
+    padding: 0.625rem 1rem;
+    font-size: 0.875rem;
+  }
+}
+
+/* Area Input File / Dropzone */
+.drag-drop-zone {
+  border: 2px dashed #cbd5e1;
+  background-color: rgba(248, 250, 252, 0.5);
+  border-radius: 0.75rem;
+  padding: 1rem;
+  text-align: center;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+}
+
+.drag-drop-zone:hover {
+  border-color: #2b66ff;
+}
+
+.drag-drop-active {
+  border-color: #2b66ff;
+  background-color: rgba(43, 102, 255, 0.05);
+}
+
+.drag-drop-error {
+  border-color: #ef4444;
+}
+
+.upload-icon {
+  width: 1.25rem;
+  height: 1.25rem;
+  color: #2b66ff;
+  margin: 0 auto 0.25rem auto;
+}
+
+@media (min-width: 768px) {
+  .upload-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+  }
+}
+
+.upload-text {
+  font-size: 0.625rem;
+  color: #64748b;
+}
+
+@media (min-width: 768px) {
+  .upload-text {
+    font-size: 0.75rem;
+  }
+}
+
+.upload-text-link {
+  color: #2b66ff;
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.upload-success-text {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #059669;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.25rem;
+  white-space: nowrap;
+}
+
+/* Grid Layout Fleksibel Kustom */
+.form-grid-2col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 0.75rem;
+}
+
+@media (min-width: 768px) {
+  .form-grid-2col {
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+}
+
+/* Input Password Berposisi Relative */
+.password-input-wrapper {
+  position: relative;
+}
+
+.btn-toggle-eye {
+  position: absolute;
+  right: 0.75rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: none;
+  border: none;
+  color: #94a3b8;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+/* Tombol Aksi */
+.btn-primary-action {
+  width: 100%;
+  background-color: #ccff00;
+  color: #0f172a;
+  font-weight: 900;
+  padding: 0.75rem 0px;
+  border-radius: 0.75rem;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 10px 15px -3px rgba(204, 255, 0, 0.2);
+  transition: background-color 0.2s ease;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  margin-top: 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+@media (min-width: 768px) {
+  .btn-primary-action {
+    padding: 1rem 0px;
+    font-size: 1rem;
+  }
+}
+
+.btn-primary-action:hover {
+  background-color: #b5e000;
+}
+
+/* Pesan Error Input */
+.error-message {
+  color: #ef4444;
+  font-size: 0.625rem;
+  font-weight: 700;
+  margin-top: 0.375rem;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+@media (min-width: 768px) {
+  .error-message {
+    font-size: 0.75rem;
+  }
+}
